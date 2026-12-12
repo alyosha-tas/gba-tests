@@ -4,7 +4,7 @@ prefetcher_branch_thumb_arm_2 crashes on console due to the prefetcher being mis
 
 fifo_dma_disable_jam and fifo_dma_disable_jam_2 also crash on console due to FIFO DMA being triggered but then disabled before it starts.
 
-branches_3 crashes on console for unknown reasons.
+branches_3 fails on console for unknown reasons.
 
 # Warning (Original warning from jsmolka)
 I don't feel comfortable putting these tests into the test suite. The failures on hardware are probably caused by the flash card.
