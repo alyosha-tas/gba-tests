@@ -48,14 +48,14 @@ test:
         bx      r5
 
 f01a:
-        mov     r12, r1
-        bx r6  ; recover to ARM mode
+        mov     r12, 1
+        b       eval
 
 code32
 align 4
 
 branches_passed:
-        mov     r12, 0
+        nop
 
 eval:
         m_vsync
