@@ -55,7 +55,8 @@ align 2
         bx      r5
 
 f01a:
-        mov     r12, r8
+        mov     r2, 1
+        mov     r12, r2
         bx r6  ; recover to ARM mode
 code32
 align 4
